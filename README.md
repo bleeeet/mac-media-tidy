@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme/hero.svg" width="100%" alt="媒体整理 mac-media-tidy：macOS 本地工具，去重、HEIC 转 JPG、视频压制、图片瘦身；示意预演清单显示每个文件的处理方式，已达标的不动，原件留底">
+</p>
+
 # 媒体整理 · mac-media-tidy
 
 把一个文件夹里的照片和视频一次性整理干净：**去重、HEIC 转 JPG、视频压制、图片瘦身**。

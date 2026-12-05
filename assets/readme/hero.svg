@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">媒体整理 · mac-media-tidy</title>
+  <desc id="desc">macOS 本地网页工具：一个文件夹一次完成去重、HEIC 转 JPG、视频压制和图片瘦身。右侧是一张示意预演清单，列出每个文件会被怎样处理，已达标的文件不动，原件默认移入「原图」文件夹留底。</desc>
+
+  <!-- 纸 #f3efe6 · 墨 #17150f · 淡墨 #6b6355 · 线 #d5cdbc · 朱砂 #a83b2b -->
+  <rect width="1200" height="420" rx="24" fill="#f3efe6"/>
+
+  <!-- 报头 -->
+  <g id="masthead" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif">
+    <text x="56" y="62" font-size="18" letter-spacing="6" fill="#6b6355">档案整理</text>
+    <line x1="168" y1="56" x2="868" y2="56" stroke="#17150f" stroke-width="1.2"/>
+    <text x="1144" y="62" text-anchor="end" font-family="Didot, Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="5" fill="#6b6355">MEDIA · ARCHIVE</text>
+  </g>
+
+  <!-- 标题 -->
+  <g id="title-block">
+    <text x="52" y="182" font-family="'Songti SC', STSong, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', serif" font-size="88" letter-spacing="14" fill="#17150f">媒体整理</text>
+    <text x="58" y="232" font-family="'SF Mono', Menlo, monospace" font-size="21" fill="#6b6355">mac-media-tidy</text>
+    <text x="58" y="280" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="22" fill="#17150f">去重 · HEIC 转 JPG · 视频压制 · 图片瘦身</text>
+    <text x="58" y="328" font-family="'Songti SC', STSong, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', serif" font-size="28" font-weight="600" fill="#a83b2b">宁可少做，不可做错。</text>
+    <text x="58" y="372" font-family="'SF Mono', Menlo, monospace" font-size="16" letter-spacing="1" fill="#9c9382">macOS · 纯本地 · 零 npm 依赖 · 文件不出本机</text>
+  </g>
+
+  <!-- 预演清单（示意） -->
+  <g id="ledger" transform="translate(620 92)">
+    <text x="0" y="22" font-family="Didot, Georgia, serif" font-size="30" fill="#a83b2b">02</text>
+    <text x="46" y="20" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" letter-spacing="4" fill="#6b6355">预演清单</text>
+    <line x1="0" y1="40" x2="524" y2="40" stroke="#17150f" stroke-width="2"/>
+
+    <g font-size="20">
+      <g transform="translate(0 74)">
+        <text font-family="'SF Mono', Menlo, monospace" fill="#17150f">IMG_2048.HEIC</text>
+        <text x="236" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" fill="#17150f">转 JPG · 保留 EXIF</text>
+      </g>
+      <line x1="0" y1="92" x2="524" y2="92" stroke="#d5cdbc"/>
+      <g transform="translate(0 120)">
+        <text font-family="'SF Mono', Menlo, monospace" fill="#17150f">IMG_2048(1).HEIC</text>
+        <text x="236" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" fill="#a83b2b">重复 · 移入「原图」</text>
+      </g>
+      <line x1="0" y1="138" x2="524" y2="138" stroke="#d5cdbc"/>
+      <g transform="translate(0 166)">
+        <text font-family="'SF Mono', Menlo, monospace" fill="#17150f">海边.mov  4K60</text>
+        <text x="236" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" fill="#17150f">H.265 · 1080p30</text>
+      </g>
+      <line x1="0" y1="184" x2="524" y2="184" stroke="#d5cdbc"/>
+      <g transform="translate(0 212)">
+        <text font-family="'SF Mono', Menlo, monospace" fill="#17150f">夜景.jpg  &gt;3MB</text>
+        <text x="236" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" fill="#17150f">瘦身到 3MB 以内</text>
+      </g>
+      <line x1="0" y1="230" x2="524" y2="230" stroke="#d5cdbc"/>
+      <g transform="translate(0 258)">
+        <text font-family="'SF Mono', Menlo, monospace" fill="#9c9382">证件照.jpg</text>
+        <text x="236" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" fill="#9c9382">已达标 · 不动</text>
+      </g>
+    </g>
+    <line x1="0" y1="280" x2="524" y2="280" stroke="#17150f" stroke-width="2"/>
+  </g>
+
+  <!-- 朱砂印：原件留底 -->
+  <g id="seal" transform="translate(1086 330) rotate(-8)">
+    <rect x="-46" y="-46" width="92" height="92" rx="8" fill="none" stroke="#a83b2b" stroke-width="3.5"/>
+    <rect x="-39" y="-39" width="78" height="78" rx="4" fill="#a83b2b" opacity="0.08"/>
+    <g font-family="'Songti SC', STSong, -apple-system, BlinkMacSystemFont, 'PingFang SC', serif" font-size="30" font-weight="700" fill="#a83b2b" text-anchor="middle">
+      <text x="-17" y="-6">原</text><text x="17" y="-6">件</text>
+      <text x="-17" y="30">留</text><text x="17" y="30">底</text>
+    </g>
+  </g>
+</svg>
